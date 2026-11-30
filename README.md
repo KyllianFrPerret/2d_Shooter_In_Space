@@ -526,7 +526,7 @@ Piochez librement. Plus vous montez, plus ça rapporte. Remplissez la colonne **
 | 🥇 | Shake plus doux avec `FastNoiseLite` au lieu de `randf_range` | Libre | ❌ | |
 | 🥇 | Le fond défile plus vite quand la difficulté monte | Libre | ❌ | |
 | 🥇 | Vibration dosée selon l'événement (tir, coup, mort) | Libre | ❌ | |
-| ☠️ | Effet épileptique  | Libre | ✅ |
+| ☠️ | Effet épileptique  | Libre | ✅ | Everywhere |
 
 </div>
 
