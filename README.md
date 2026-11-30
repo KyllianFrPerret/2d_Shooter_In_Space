@@ -1,3 +1,6 @@
+### ATTENTION ! Réduisez le son avant de lancer le jeu
+
+
 # TD Shoot them up 2D - Spaceship
 
 <p align="center"><img src="ReadmeImg/apercu.png" alt="Aperçu du jeu"></p>
