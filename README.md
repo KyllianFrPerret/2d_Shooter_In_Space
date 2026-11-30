@@ -520,12 +520,12 @@ Piochez librement. Plus vous montez, plus ça rapporte. Remplissez la colonne **
 | 🥈 | Invincibilité qui clignote | 2.2 | ✅ | Scripts/player.gd|
 | 🥈 | Pop d'apparition, squash & stretch | 2.3 | ✅ | Scripts/enemy.gd | Scripts/hud.gd |
 | 🥇 | Ralenti de game over, panneau qui rebondit | 2.3 | ✅ |
-| 🥇 | Recul du vaisseau à chaque tir (le sprite recule puis revient) | Libre | ❌ |
-| 🥇 | Score flottant (« +100 ») qui monte et disparaît à la position de l'ennemi | Libre | ❌ |
-| 🥇 | Traînée derrière les tirs (`Line2D` ou particules) | Libre | ❌ |
-| 🥇 | Shake plus doux avec `FastNoiseLite` au lieu de `randf_range` | Libre | ❌ |
-| 🥇 | Le fond défile plus vite quand la difficulté monte | Libre | ❌ |
-| 🥇 | Vibration dosée selon l'événement (tir, coup, mort) | Libre | ❌ |
+| 🥇 | Recul du vaisseau à chaque tir (le sprite recule puis revient) | Libre | ❌ | |
+| 🥇 | Score flottant (« +100 ») qui monte et disparaît à la position de l'ennemi | Libre | ❌ | |
+| 🥇 | Traînée derrière les tirs (`Line2D` ou particules) | Libre | ❌ | |
+| 🥇 | Shake plus doux avec `FastNoiseLite` au lieu de `randf_range` | Libre | ❌ | |
+| 🥇 | Le fond défile plus vite quand la difficulté monte | Libre | ❌ | |
+| 🥇 | Vibration dosée selon l'événement (tir, coup, mort) | Libre | ❌ | |
 | ☠️ | Effet épileptique  | Libre | ✅ |
 
 </div>
