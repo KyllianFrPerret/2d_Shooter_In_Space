@@ -510,23 +510,23 @@ Piochez librement. Plus vous montez, plus ça rapporte. Remplissez la colonne **
 
 | | Effet | Vu en | Fait |
 |---|---|---|:---:|
-| 🥉 | Flash blanc à l'impact | 1.4 | ✅ |
-| 🥉 | Son de tir avec pitch aléatoire | 1.3 | ✅ |
-| 🥉 | Explosion et étincelles d'impact | 1.4 | ✅ |
-| 🥉 | Score qui punch, flash rouge au dégât | 1.5 | ✅ |
-| 🥈 | Screen shake par trauma | 2.1 | ✅ |
-| 🥈 | Hitstop | 2.1 | ✅ |
-| 🥈 | Débris (permanence) | 2.2 | ✅ |
-| 🥈 | Invincibilité qui clignote | 2.2 | ✅ |
-| 🥈 | Pop d'apparition, squash & stretch | 2.3 | ✅ |
+| 🥉 | Flash blanc à l'impact | 1.4 | ✅ | Scripts/enemy.gd et Effects/hit_spark.tscn.|
+| 🥉 | Son de tir avec pitch aléatoire | 1.3 | ✅ | Scripts/weapon.gd|
+| 🥉 | Explosion et étincelles d'impact | 1.4 | ✅ | Scripts/enemy.gd, Effects/explosion.tscn et Effects/hit_spark.tscn |
+| 🥉 | Score qui punch, flash rouge au dégât | 1.5 | ✅ | Scripts/hud.gd |
+| 🥈 | Screen shake par trauma | 2.1 | ✅ | Scripts/camera_shake.gd |
+| 🥈 | Hitstop | 2.1 | ✅ | Scripts/game_manager.gd|
+| 🥈 | Débris (permanence) | 2.2 | ✅ | Scripts/enemy.gd et Effects/debris.tscn|
+| 🥈 | Invincibilité qui clignote | 2.2 | ✅ | Scripts/player.gd|
+| 🥈 | Pop d'apparition, squash & stretch | 2.3 | ✅ | Scripts/enemy.gd | Scripts/hud.gd |
 | 🥇 | Ralenti de game over, panneau qui rebondit | 2.3 | ✅ |
 | 🥇 | Recul du vaisseau à chaque tir (le sprite recule puis revient) | Libre | ❌ |
 | 🥇 | Score flottant (« +100 ») qui monte et disparaît à la position de l'ennemi | Libre | ❌ |
-| 🥇 | Traînée derrière les tirs (`Line2D` ou particules) | Libre | ✅ |
+| 🥇 | Traînée derrière les tirs (`Line2D` ou particules) | Libre | ❌ |
 | 🥇 | Shake plus doux avec `FastNoiseLite` au lieu de `randf_range` | Libre | ❌ |
 | 🥇 | Le fond défile plus vite quand la difficulté monte | Libre | ❌ |
 | 🥇 | Vibration dosée selon l'événement (tir, coup, mort) | Libre | ❌ |
-| 🥇 | Effet épileptique  | Libre | ✅ |
+| ☠️ | Effet épileptique  | Libre | ✅ |
 
 </div>
 
