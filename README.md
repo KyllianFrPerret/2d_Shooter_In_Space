@@ -509,7 +509,7 @@ Piochez librement. Plus vous montez, plus ça rapporte. Remplissez la colonne **
 <div align="center">
 
 | | Effet | Vu en | Fait | Fichier |
-|---|---|---|---||:---:|
+|---|---|---|---|:---:|
 | 🥉 | Flash blanc à l'impact | 1.4 | ✅ | Scripts/enemy.gd et Effects/hit_spark.tscn.|
 | 🥉 | Son de tir avec pitch aléatoire | 1.3 | ✅ | Scripts/weapon.gd|
 | 🥉 | Explosion et étincelles d'impact | 1.4 | ✅ | Scripts/enemy.gd, Effects/explosion.tscn et Effects/hit_spark.tscn |
